@@ -35,7 +35,11 @@ Key Performance Indicators (KPIs)
 - Profit Margin
 
 Dashboard Preview
-Dashboard screenshots will be added here.
+Dashboard 1
+![Sales Dashboard 1](dashboard1.png)
+
+Dashboard 2
+![Sales Dashboard 2](dashboard2.png)
 
 Key Insights
 Business insights will be added after completing the analysis.

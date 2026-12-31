@@ -46,3 +46,9 @@ Business insights will be added after completing the analysis.
 
 Conclusion
 This project demonstrates the application of Power BI, Power Query and DAX in transforming raw sales data into an interactive dashboard to analyse business performance and support data-driven decision-making.
+
+Project Files
+- [Power BI Dashboard](Sales_Revenue_Analysis.pbix)
+- [Sales Dataset](Sales_Revenue_Raw_Data.xlsx)
+- [Dashboard Screenshot 1](dashboard1.png)
+- [Dashboard Screenshot 2](dashboard2.png)

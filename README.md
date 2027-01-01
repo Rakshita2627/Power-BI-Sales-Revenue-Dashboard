@@ -44,6 +44,7 @@ Created a Calendar table containing:
 - Month
 - Month Year
 - Quarter
+
 Established a one-to-many relationship between Calendar[Date] and Raw_Sales_Data[Order_Date] to support time-based analysis and consistent date filtering.
 
 DAX Measures
